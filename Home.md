@@ -1,1 +1,7 @@
-Welcome to the ngSolr wiki!
+## Dependencies
+
+## Installation
+
+## Giving ngSolr access to your Apache Solr server
+
+## Components
